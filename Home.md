@@ -83,7 +83,47 @@ Voorbeeld van een Dockerfile:
 
 # Docker Compose
 
-(nog te maken: een uitegebreide uitleg van wat het is en waarvoor het word gebruikt word en vb van een bestand met uitleg nog)!!!!
+Docker Compose is een handige tool waarmee je meerdere containers tegelijkertijd kunt gebruiken. In plaats van handmatig elke container apart op te starten met docker run, gebruik je met Docker Compose een YAML-configuratiebestand waarin je beschrijft hoe je wilt dat je volledige applicatieomgeving eruit moet zien. Denk bijvoorbeeld aan een website die een backend, een frontend en een database nodig heeft. Deze drie containers kun je dan samen opstarten met één enkel commando:  
+
+docker-compose up  
+
+## Waarvoor wordt Docker Compose gebruikt?
+* Om complexere toepassingen met meerdere containers eenvoudiger te beheren.
+
+* Om een overzichtelijker en herhaalbaar proces te hebben voor het opzetten van ontwikkel- en testomgevingen.
+
+* Je hoeft minder losse docker-commando’s te onthouden en uit te voeren.
+
+* Handig voor lokale ontwikkeling en CI/CD (automatisch bouwen en testen van applicaties).
+
+## Voorbeeld: Docker Compose bestand
+Hieronder zie je een voorbeeld van een docker-compose.yml bestand dat twee containers opstart:
+
+1. Een Node.js-applicatie
+
+2. Een MongoDB-database
+
+<img src="https://github.com/user-attachments/assets/aba5183b-b390-4c97-832f-d0de25d11e09" width="600">  
+
+| Commando | Uitleg |
+| --- | --- |
+|version: '3' | geeft de versie aan van het Compose-formaat.|
+|services | hier beschrijf je alle containers (services) die je nodig hebt.|
+|build: .| Docker gaat een image bouwen op basis van de Dockerfile in deze map.|
+|ports | poort 3000 op je computer wordt gekoppeld aan poort 3000 in de container.|
+|volumes | koppelt je projectmap op je computer aan de map in de container zodat wijzigingen meteen zichtbaar zijn.|
+|depends_on | geeft aan dat de backend pas wordt opgestart nadat de database gestart is.|
+|image | mongo: gebruikt de officiële MongoDB Docker image van Docker Hub.|
+|ports| koppelt poort 27017 op je pc aan poort 27017 in de container.|
 
 # Besluit
-Docker is een krachtig hulpmiddel om applicaties in een gecontroleerde omgeving te draaien. Door deze oefening heb ik geleerd hoe je Docker installeert, hoe je ermee werkt via de terminal, en hoe je met Dockerfiles en Docker Compose een project opzet.
+Docker is een krachtig hulpmiddel om applicaties in een gecontroleerde omgeving te draaien. Door deze oefening heb ik geleerd hoe je Docker installeert, hoe je ermee werkt via de terminal, en hoe je met Dockerfiles en Docker Compose een project opzet. Met al deze informatie kan ik verder werken aan de volgende opdrachten.
+
+# Bronnen
+* https://www.youtube.com/watch?v=DQdB7wFEygo
+* https://docs.docker.com/reference/cli/docker/image/pull/
+* https://docs.docker.com/compose/
+* https://www.youtube.com/watch?v=SXwC9fSwct8
+* https://en.wikipedia.org/wiki/Docker_(software)
+* https://en.wikiversity.org/wiki/Docker/Compose
+* https://www.youtube.com/watch?v=pg19Z8LL06w
