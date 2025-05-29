@@ -10,28 +10,16 @@ In het hede is Docker een standaard geworden in softwareontwikkeling. Het wordt 
 
 Ga naar https://www.docker.com/products/docker-desktop
 
-Download hier de juiste versie van docker desktop voor jouw besturingssysteem (Windows of macOS):
+1. Download hier de juiste versie van docker desktop voor jouw besturingssysteem (Windows of macOS):
 <img src="https://github.com/user-attachments/assets/ca8b50c3-aa73-46be-90a2-c8bc917ce392" width="600">  
 
-Open het bestand en volg de installatie-instructies:  
+2. Open het bestand en volg de installatie-instructies:  
 <img src="https://github.com/user-attachments/assets/6c2fdb58-b794-42a2-8300-e2c5dc25884b" width="600">
 <img src="https://github.com/user-attachments/assets/5596620e-85f5-4377-b929-e3340835e88f" width="600">  
 
-Tot slot open je Docker Desktop en meld je je aan of registreer je een account.  
+3. Tot slot open je Docker Desktop en meld je je aan of registreer je een account.  
 <img src="https://github.com/user-attachments/assets/4f767567-0359-41dc-a721-f58530293c36" width="600">  
 <img src="https://github.com/user-attachments/assets/75380ae7-971d-4062-827c-89b9a0c3d5e9" width="600">  
-
-
-# Docker 101 Tutorial
-Ik heb de [Docker 101 tutorial](https://www.docker.com/101-tutorial) gevolgd. In deze tutorial leer je onder andere:
-
-Hoe je een container start
-
-Hoe Docker-images werken
-
-Hoe je zelf een eenvoudige applicatie in een container zet
-
-Het is een goede eerste stap om de basisprincipes van Docker te begrijpen.
 
 # Basiscommando’s
 Hieronder staan enkele belangrijke commando’s die ik zelf getest heb in de terminal:
