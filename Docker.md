@@ -1,3 +1,12 @@
+## Navigatie
+[Home](https://github.com/Robbyra/ITLandscape/wiki) • 
+[Docker](https://github.com/Robbyra/ITLandscape/wiki/Docker) • 
+[CMS](https://github.com/Robbyra/ITLandscape/wiki/CMS) • 
+[MongoDB](https://github.com/Robbyra/ITLandscape/wiki/MongoDB) • 
+[CI/CD](https://github.com/Robbyra/ITLandscape/wiki/CI-CD)
+
+---
+
 # Inleiding tot Docker
 Docker is een platform waarmee je applicaties kunt gebruiken in containers. Het bevat alles wat nodig is om een applicatie correct te laten werken: de code, libraries, instellingen,... . Dit zorgt ervoor dat een applicatie altijd op dezelfde manier draait, ongeacht het systeem.
 
