@@ -1,3 +1,10 @@
+## Navigatie
+[Home](https://github.com/Robbyra/ITLandscape/wiki) • 
+[Docker](https://github.com/Robbyra/ITLandscape/wiki/Docker) • 
+[CMS](https://github.com/Robbyra/ITLandscape/wiki/CMS) • 
+[MongoDB](https://github.com/Robbyra/ITLandscape/wiki/MongoDB) • 
+[CI/CD](https://github.com/Robbyra/ITLandscape/wiki/CI-CD)
+
 # CI/CD Pipeline met GitHub Actions
 
 Voor deze opdracht moet ik een CI/CD pipeline opzetten met behulp van GitHub Actions. CI/CD zorgt ervoor dat je automatisch je code test, bouwt en eventueel deployed zodra je een wijziging maakt.
