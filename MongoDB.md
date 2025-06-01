@@ -98,12 +98,13 @@ Als alles goed is zie je nu de dashboard van Mongo Express!!
 
 Hier zijn enkele handige Docker-commando's om je MongoDB container te beheren:  
 
+- `docker exec -t mongodb sh -c 'mongodump --archive' > backup.archive`:  
 <img src="https://github.com/user-attachments/assets/32a0ddb7-ce85-4a40-b540-b8d160a8daa6" width="600"/>  
 
-docker stop mongodb:  
+- `docker stop mongodb`:  
 <img src="https://github.com/user-attachments/assets/005db85c-b2f5-4316-8a80-d41a4a068f34" width="600"/>  
 
-docker start mongodb:  
+- `docker start mongodb`:  
 <img src="https://github.com/user-attachments/assets/2206637a-c2b8-4b8d-92a7-decace9e77ef" width="600"/>  
 
 ## Besluit
