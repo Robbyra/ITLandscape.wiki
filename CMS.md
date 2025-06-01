@@ -1,3 +1,12 @@
+## Navigatie
+[Home](https://github.com/Robbyra/ITLandscape/wiki) • 
+[Docker](https://github.com/Robbyra/ITLandscape/wiki/Docker) • 
+[CMS](https://github.com/Robbyra/ITLandscape/wiki/CMS) • 
+[MongoDB](https://github.com/Robbyra/ITLandscape/wiki/MongoDB) • 
+[CI/CD](https://github.com/Robbyra/ITLandscape/wiki/CI-CD)
+
+---
+
 # Welk CMS heb ik gekozen en waarom?
 
 Voor deze opdracht moesten we een CMS (Content Management System) naar keuze opzetten met behulp van Docker.  
